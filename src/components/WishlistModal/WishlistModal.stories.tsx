@@ -4,8 +4,8 @@ import { WishlistModal } from "./WishlistModal";
 const meta = {
   title: "Components/WishlistModal",
   component: WishlistModal,
-  parameters: { docs: { story: { inline: false, iframeHeight: 480 } } },
-  decorators: [(Story) => (<div className="story-center-wrap" style={{ minHeight: "448px", display: "flex", alignItems: "center", justifyContent: "center", position: "relative", padding: "16px" }}><style>{`.story-center-wrap > * { position: relative !important; inset: auto !important; transform: none !important; margin: 0 auto !important; }`}</style><Story /></div>)],
+  parameters: { layout: "centered", docs: { story: { inline: false, iframeHeight: 640 } } },
+  decorators: [(Story) => (<div className="sb-unclip-wishlistmodal" style={{ width: "100%", minHeight: "592px", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", overflow: "visible" }}><style>{`.sb-unclip-wishlistmodal *, .sb-unclip-wishlistmodal *::before, .sb-unclip-wishlistmodal *::after { position: relative !important; top: auto !important; right: auto !important; bottom: auto !important; left: auto !important; inset: auto !important; transform: none !important; max-height: none !important; }`}</style><Story /></div>)],
   tags: ["autodocs"],
   parameters: {
     layout: "centered",

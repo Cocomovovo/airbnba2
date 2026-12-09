@@ -4,8 +4,8 @@ import { Toast } from "./Toast";
 const meta = {
   title: "Components/Toast",
   component: Toast,
-  parameters: { docs: { story: { inline: false, iframeHeight: 180 } } },
-  decorators: [(Story) => (<div className="story-center-wrap" style={{ minHeight: "148px", display: "flex", alignItems: "center", justifyContent: "center", position: "relative", padding: "16px" }}><style>{`.story-center-wrap > * { position: relative !important; inset: auto !important; transform: none !important; margin: 0 auto !important; }`}</style><Story /></div>)],
+  parameters: { layout: "centered", docs: { story: { inline: false, iframeHeight: 200 } } },
+  decorators: [(Story) => (<div className="sb-unclip-toast" style={{ width: "100%", minHeight: "152px", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", overflow: "visible" }}><style>{`.sb-unclip-toast *, .sb-unclip-toast *::before, .sb-unclip-toast *::after { position: relative !important; top: auto !important; right: auto !important; bottom: auto !important; left: auto !important; inset: auto !important; transform: none !important; max-height: none !important; }`}</style><Story /></div>)],
   tags: ["autodocs"],
   parameters: {
     layout: "centered",

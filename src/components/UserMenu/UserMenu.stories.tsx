@@ -5,8 +5,8 @@ import type { UserMenuItem } from "./UserMenu";
 const meta = {
   title: "Components/UserMenu",
   component: UserMenu,
-  parameters: { docs: { story: { inline: false, iframeHeight: 320 } } },
-  decorators: [(Story) => (<div className="story-center-wrap" style={{ minHeight: "288px", display: "flex", alignItems: "center", justifyContent: "center", position: "relative", padding: "16px" }}><style>{`.story-center-wrap > * { position: relative !important; inset: auto !important; transform: none !important; margin: 0 auto !important; }`}</style><Story /></div>)],
+  parameters: { layout: "centered", docs: { story: { inline: false, iframeHeight: 360 } } },
+  decorators: [(Story) => (<div className="sb-unclip-usermenu" style={{ width: "100%", minHeight: "312px", display: "flex", alignItems: "center", justifyContent: "center", padding: "24px", boxSizing: "border-box", overflow: "visible" }}><style>{`.sb-unclip-usermenu *, .sb-unclip-usermenu *::before, .sb-unclip-usermenu *::after { position: relative !important; top: auto !important; right: auto !important; bottom: auto !important; left: auto !important; inset: auto !important; transform: none !important; max-height: none !important; }`}</style><Story /></div>)],
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
