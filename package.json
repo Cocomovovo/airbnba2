@@ -25,6 +25,7 @@
     "ds:test": "node scripts/ds-test.mjs",
     "storybook": "node scripts/figma-mcp-setup.mjs && node scripts/storybook-dev.mjs",
     "build-storybook": "storybook build",
+    "build": "pnpm build-storybook",
     "web:dev": "vite",
     "web:build": "vite build",
     "web:preview": "vite preview",
