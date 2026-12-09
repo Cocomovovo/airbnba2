@@ -1,0 +1,12 @@
+/* Logo — brand mark with PNG image */
+.ds-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.ds-logo__img {
+  display: block;
+  height: calc(var(--spacing) * 8);
+  width: auto;
+}

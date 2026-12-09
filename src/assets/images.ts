@@ -26,8 +26,8 @@ const urls = import.meta.glob("../../my-assets/images/*.{png,jpg,jpeg,webp,gif,a
   import: "default",
 }) as Record<string, string>;
 
-/** 이름으로 쓸 수 있는 파일만(소문자·숫자·대시). 정리 전 파일은 `pnpm assets` 를 돌리면 보인다. */
-const SAFE_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** 이름으로 쓸 수 있는 파일만(영문·숫자·대시·등호). 정리 전 파일은 `pnpm assets` 를 돌리면 보인다. */
+const SAFE_NAME = /^[a-zA-Z0-9]+(?:[-=][a-zA-Z0-9]+)*$/;
 
 export const userImages: UserImage[] = Object.entries(urls)
   .map(([path, url]) => {

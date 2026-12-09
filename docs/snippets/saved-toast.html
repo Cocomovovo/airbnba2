@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saved Toast Notification</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f7f7f7; min-height: 100vh; position: relative;">
+
+<!-- Toast Container - Fixed bottom-left -->
+<div style="position: fixed; left: 24px; bottom: 24px; background: #ffffff; border-radius: 16px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12); padding: 12px 16px; display: flex; align-items: center; gap: 12px; z-index: 4000; max-width: 360px;">
+
+  <!-- Thumbnail -->
+  <img
+    src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='8' fill='%23E0E0E0'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui' font-size='10' fill='%23717171'%3EPhoto%3C/text%3E%3C/svg%3E"
+    alt=""
+    style="width: 44px; height: 44px; border-radius: 8px; object-fit: cover; flex-shrink: 0;"
+  />
+
+  <!-- Message -->
+  <span style="font-size: 14px; color: #222222; flex: 1; line-height: 1.4;">Saved to <strong>My Favorites</strong></span>
+
+  <!-- Change Button -->
+  <button style="background: none; border: none; cursor: pointer; padding: 0; font-size: 14px; font-weight: 590; color: #222222; font-family: inherit; text-decoration: underline; flex-shrink: 0;">Change</button>
+
+</div>
+
+</body>
+</html>

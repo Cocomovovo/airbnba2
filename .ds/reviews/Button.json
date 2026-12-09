@@ -1,0 +1,11 @@
+{
+  "component": "Button",
+  "reviewedAt": "2026-12-07T22:30:00.000Z",
+  "reviewer": "student",
+  "codeHash": "da912c8c17936676c2ba2b81b7a5fdf474d449b1a0af1cc1d30aa78eac1ee8f1",
+  "cssHash": "ed428df37ec16685807c85f260315f1b9e9b074defc59352709710921e652c1c",
+  "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+  "tokensHash": "6431fd7214e2bcaf3e029f0f05325313e4cbe9de67014d0f05b8d7a9b65a0bbd",
+  "scope": "full public API and shipped states",
+  "status": "approved"
+}

@@ -1,0 +1,57 @@
+/* ServiceTab — semantic/layout tokens only. No primitives (G1). */
+.ds-service-tab {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+  background: none;
+  border: none;
+  padding: calc(var(--spacing) * 2);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  width: calc(var(--spacing) * 15);
+  border-radius: var(--radius-md);
+  transition: background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ds-service-tab:hover {
+  background: var(--color-surface);
+}
+
+.ds-service-tab:active {
+  background: var(--color-surface-raised);
+}
+
+.ds-service-tab__icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+  border-radius: var(--radius-md);
+  border: 1.5px solid transparent;
+  background: var(--color-bg);
+  overflow: visible;
+}
+
+.ds-service-tab--selected .ds-service-tab__icon-box {
+  border-color: var(--color-primary);
+}
+
+.ds-service-tab:hover .ds-service-tab__icon-box {
+  background: var(--color-surface);
+}
+
+.ds-service-tab__icon-box img {
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+  object-fit: contain;
+}
+
+.ds-service-tab__label {
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  margin: 0;
+  text-align: center;
+}

@@ -1,0 +1,192 @@
+/* WishlistModal — centered modal with dark backdrop */
+.ds-wishlist-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--color-overlay);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3000;
+  animation: ds-wishlist-overlay-fade-in 180ms ease-out forwards;
+}
+
+@keyframes ds-wishlist-overlay-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.ds-wishlist-modal {
+  background: var(--color-bg);
+  border-radius: calc(var(--spacing) * 6);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: calc(var(--spacing) * 120);
+  animation: ds-wishlist-modal-slide-in 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes ds-wishlist-modal-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--spacing) * 5)) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Header */
+.ds-wishlist-modal__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--spacing) * 5) calc(var(--spacing) * 6);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ds-wishlist-modal__back {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: calc(var(--spacing) * 2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+  transition: background-color 150ms ease;
+}
+
+.ds-wishlist-modal__back:hover {
+  background: var(--color-surface);
+}
+
+.ds-wishlist-modal__title {
+  font-size: var(--text-body-1);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.ds-wishlist-modal__header-spacer {
+  width: calc(var(--spacing) * 8);
+}
+
+/* Body */
+.ds-wishlist-modal__body {
+  padding: calc(var(--spacing) * 6);
+}
+
+.ds-wishlist-modal__input-wrapper {
+  position: relative;
+  margin-bottom: calc(var(--spacing) * 2);
+}
+
+.ds-wishlist-modal__label {
+  display: block;
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-text);
+  margin-bottom: calc(var(--spacing) * 2);
+}
+
+.ds-wishlist-modal__input {
+  width: 100%;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 10) calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  border: 1px solid var(--color-border);
+  border-radius: calc(var(--spacing) * 2);
+  font-size: var(--text-body-1);
+  font-family: var(--font-sans);
+  outline: none;
+  transition: border-color 150ms ease;
+  box-sizing: border-box;
+}
+
+.ds-wishlist-modal__input:focus {
+  border-color: var(--color-text);
+}
+
+.ds-wishlist-modal__clear {
+  position: absolute;
+  right: calc(var(--spacing) * 3);
+  top: calc(var(--spacing) * 10);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: calc(var(--spacing));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary);
+  transition: background-color 150ms ease;
+}
+
+.ds-wishlist-modal__clear:hover {
+  background: var(--color-surface);
+}
+
+.ds-wishlist-modal__counter {
+  font-size: var(--text-body-2);
+  color: var(--color-text-secondary);
+  margin: 0;
+  text-align: right;
+}
+
+/* Footer */
+.ds-wishlist-modal__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(var(--spacing) * 4) calc(var(--spacing) * 6);
+  border-top: 1px solid var(--color-border);
+}
+
+.ds-wishlist-modal__cancel {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  border-radius: calc(var(--spacing) * 2);
+  transition: background-color 150ms ease;
+}
+
+.ds-wishlist-modal__cancel:hover {
+  background: var(--color-surface);
+}
+
+.ds-wishlist-modal__create {
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 6);
+  background: var(--color-text);
+  border: none;
+  border-radius: calc(var(--spacing) * 2);
+  font-size: var(--text-body-2);
+  font-weight: 590;
+  color: var(--color-bg);
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: opacity 150ms ease;
+}
+
+.ds-wishlist-modal__create:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.ds-wishlist-modal__create--disabled {
+  background: var(--color-border);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

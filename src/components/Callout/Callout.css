@@ -1,0 +1,44 @@
+/* Callout — semantic/layout tokens only. No primitives (G1). */
+.ds-callout {
+  display: flex;
+  gap: calc(var(--spacing) * 3);
+  padding: calc(var(--spacing) * 4);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  line-height: var(--leading-normal);
+  background: var(--color-surface);
+  border: var(--border-width-thin) solid var(--color-border);
+  color: var(--color-text);
+}
+
+.ds-callout__icon {
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-callout__content {
+  flex: 1;
+}
+
+/* Info variant */
+.ds-callout--info {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+/* Warning variant */
+.ds-callout--warning {
+  background: var(--color-surface-raised);
+  border-color: var(--color-warning);
+}
+
+/* Success variant */
+.ds-callout--success {
+  background: var(--color-surface);
+  border-color: var(--color-success);
+}

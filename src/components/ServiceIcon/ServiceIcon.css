@@ -1,0 +1,15 @@
+/* ServiceIcon — PNG-based icons for service categories */
+.ds-service-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.ds-service-icon__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}

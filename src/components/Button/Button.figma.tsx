@@ -4,23 +4,24 @@
 import figma from "@figma/code-connect";
 import { Button } from "./Button";
 
-figma.connect(Button, "https://www.figma.com/design/SAMPLEKEY123/?node-id=0-4856", {
+figma.connect(Button, "https://www.figma.com/design/uYGL9wNG7uDO6CNxGpj5Er/Airbnb-UI-Kit--Community-?node-id=232-1522", {
   props: {
     variant: figma.enum("Type", {
       "Primary": "primary",
       "Secondary": "secondary",
-      "Outline": "outline",
       "Tertiary": "tertiary",
+      "Link": "link",
     }),
     size: figma.enum("Size", {
-      "L": "l",
-      "M": "m",
-      "S": "s",
+      "Default": "default",
+      "Small": "small",
     }),
-    hasIcon: figma.boolean("Has icon"),
+    loading: figma.boolean("Loading"),
+    fullWidth: figma.boolean("Full width"),
+    disabled: figma.boolean("Disabled"),
     children: figma.string("Label"),
   },
-  example: ({ variant, size, hasIcon, children }) => (
-    <Button variant={variant} size={size} hasIcon={hasIcon}>{children}</Button>
+  example: ({ variant, size, loading, fullWidth, disabled, children }) => (
+    <Button variant={variant} size={size} loading={loading} fullWidth={fullWidth} disabled={disabled}>{children}</Button>
   ),
 });

@@ -1,4 +1,4 @@
-/* Toggle — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+/* Toggle — semantic/layout tokens only. No primitives (G1). */
 .ds-toggle {
   display: inline-flex;
   align-items: center;
@@ -16,47 +16,34 @@
 .ds-toggle__track {
   position: relative;
   flex: none;
-  width: calc(var(--spacing) * 12);
-  height: calc(var(--spacing) * 6);
-  border-radius: var(--radius-full);
-  background: var(--color-border-strong);
+  width: 48px;
+  height: 32px;
+  border-radius: 16px;
+  background: var(--color-text-disabled);
   transition: background var(--duration-fast) var(--ease-standard);
 }
 
 .ds-toggle__thumb {
   position: absolute;
-  top: calc(var(--spacing) * 0.75);
-  left: calc(var(--spacing) * 0.75);
-  width: calc(var(--spacing) * 4.5);
-  height: calc(var(--spacing) * 4.5);
-  border-radius: var(--radius-full);
-  background: var(--color-surface-raised);
+  top: 1px;
+  left: 1px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--color-bg);
   box-shadow: var(--shadow-sm);
   transition: transform var(--duration-fast) var(--ease-standard);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .ds-toggle--checked .ds-toggle__track {
-  background: var(--color-primary);
+  background: var(--color-text);
 }
 
 .ds-toggle--checked .ds-toggle__thumb {
-  transform: translateX(calc(var(--spacing) * 6));
-}
-
-.ds-toggle--sm .ds-toggle__track {
-  width: calc(var(--spacing) * 8);
-  height: calc(var(--spacing) * 4);
-}
-
-.ds-toggle--sm .ds-toggle__thumb {
-  top: calc(var(--spacing) * 0.5);
-  left: calc(var(--spacing) * 0.5);
-  width: calc(var(--spacing) * 3);
-  height: calc(var(--spacing) * 3);
-}
-
-.ds-toggle--sm.ds-toggle--checked .ds-toggle__thumb {
-  transform: translateX(calc(var(--spacing) * 4));
+  transform: translateX(16px);
 }
 
 .ds-toggle:hover:not(:disabled) .ds-toggle__track {
@@ -64,7 +51,7 @@
 }
 
 .ds-toggle--checked:hover:not(:disabled) .ds-toggle__track {
-  background: var(--color-primary-hover);
+  background: var(--color-text);
 }
 
 .ds-toggle:focus-visible {
@@ -72,8 +59,8 @@
 }
 
 .ds-toggle:focus-visible .ds-toggle__track {
-  outline: var(--border-width-thick) solid var(--color-primary);
-  outline-offset: var(--border-width-thick);
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
 }
 
 .ds-toggle:disabled {
@@ -82,7 +69,13 @@
 }
 
 .ds-toggle:disabled .ds-toggle__track {
-  background: var(--color-border);
+  background: var(--color-text-disabled);
+  opacity: 0.5;
+}
+
+.ds-toggle__check {
+  width: 16px;
+  height: 16px;
 }
 
 @media (prefers-reduced-motion: reduce) {

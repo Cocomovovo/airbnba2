@@ -1,0 +1,39 @@
+/* Navigation — semantic/layout tokens only. No primitives (G1). */
+.ds-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  border-bottom: var(--border-width-thin) solid var(--color-border);
+}
+
+/* Main navigation (1440×81) */
+.ds-navigation--main {
+  height: calc(var(--spacing) * 20); /* 80px, Figma: 81px */
+  padding: 0 calc(var(--spacing) * 20);
+}
+
+/* Compact navigation (352×48) */
+.ds-navigation--compact {
+  height: calc(var(--spacing) * 12); /* 48px */
+  padding: 0 calc(var(--spacing) * 4);
+}
+
+/* Extended navigation (743×63) */
+.ds-navigation--extended {
+  height: calc(var(--spacing) * 16); /* 64px, Figma: 63px */
+  padding: 0 calc(var(--spacing) * 4);
+}
+
+.ds-navigation__logo {
+  flex-shrink: 0;
+}
+
+.ds-navigation__content {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 4);
+  flex: 1;
+  justify-content: flex-end;
+}
