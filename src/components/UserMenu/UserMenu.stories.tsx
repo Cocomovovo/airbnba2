@@ -5,6 +5,7 @@ import type { UserMenuItem } from "./UserMenu";
 const meta = {
   title: "Components/UserMenu",
   component: UserMenu,
+  parameters: { docs: { story: { inline: false, iframeHeight: 420 } } },
   tags: ["autodocs"],
   parameters: {
     layout: "centered",

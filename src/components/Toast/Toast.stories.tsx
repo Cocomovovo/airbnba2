@@ -4,6 +4,7 @@ import { Toast } from "./Toast";
 const meta = {
   title: "Components/Toast",
   component: Toast,
+  parameters: { docs: { story: { inline: false, iframeHeight: 420 } } },
   tags: ["autodocs"],
   parameters: {
     layout: "centered",

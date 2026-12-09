@@ -4,6 +4,7 @@ import { WishlistModal } from "./WishlistModal";
 const meta = {
   title: "Components/WishlistModal",
   component: WishlistModal,
+  parameters: { docs: { story: { inline: false, iframeHeight: 420 } } },
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
