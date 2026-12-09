@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
-  "entry": null,
+  "schema_version": 2,
   "title": "Airbnb",
   "locale": "en",
-  "routes": [
-    { "path": "/", "page": "Home", "file": "src/pages/HomePage.tsx" },
-    { "path": "/listing", "page": "ListingDetail", "file": "src/pages/ListingDetailPage.tsx" }
-  ]
+  "pages": [
+    { "name": "Home", "path": "/", "entry": "my-website/pages/HomePage.tsx" },
+    { "name": "ListingDetail", "path": "/listing", "entry": "my-website/pages/ListingDetailPage.tsx" }
+  ],
+  "routes": ["/", "/listing"]
 }
