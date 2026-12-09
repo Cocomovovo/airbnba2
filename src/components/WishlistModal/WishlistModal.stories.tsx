@@ -4,7 +4,8 @@ import { WishlistModal } from "./WishlistModal";
 const meta = {
   title: "Components/WishlistModal",
   component: WishlistModal,
-  parameters: { docs: { story: { inline: false, iframeHeight: 420 } } },
+  parameters: { docs: { story: { inline: false, iframeHeight: 480 } } },
+  decorators: [(Story) => (<div className="story-center-wrap" style={{ minHeight: "448px", display: "flex", alignItems: "center", justifyContent: "center", position: "relative", padding: "16px" }}><style>{`.story-center-wrap > * { position: relative !important; inset: auto !important; transform: none !important; margin: 0 auto !important; }`}</style><Story /></div>)],
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
